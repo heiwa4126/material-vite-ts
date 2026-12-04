@@ -1,6 +1,6 @@
 # material-vite-ts
 
-MUI本家にあった Vite+React(TypeScript) の examplesをやってみる。
+MUI 本家にあった Vite+React(TypeScript) の examples をやってみる。
 
 出所:
 
@@ -9,19 +9,29 @@ MUI本家にあった Vite+React(TypeScript) の examplesをやってみる。
 
 ## 変更点
 
-- pnpmでやった。
+- (new) vite+ に migrate した
+- pnpm でやった。
 - .tsx を再フォーマットした.
 - @vitejs/plugin-react-swc にした。
 - "moduleResolution" を "bundler" にした。
 - pnpm lint できるようにした。
 
+## 実行
+
+```sh
+vp i
+vp dev
+vp build && vp preview
+vp check --fix
+```
+
 ## メモ
 
-package.jsonで、モジュールのバージョンが全部 "latest"
+package.json で、モジュールのバージョンが全部 "latest"
 
-以下オリジナルのREADME.
+---
 
-<hr>
+(以下オリジナルの README)
 
 # Material UI - Vite.js in Typescript example
 
