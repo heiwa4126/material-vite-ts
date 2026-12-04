@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "vp dev",
     "build": "tsc && vp build",
-    "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "preview": "vp preview",
     "prepare": "vp config"
   },
@@ -22,13 +21,7 @@
     "@types/node": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
-    "@typescript-eslint/eslint-plugin": "latest",
-    "@typescript-eslint/parser": "latest",
     "@vitejs/plugin-react": "latest",
-    "@vitejs/plugin-react-swc": "latest",
-    "eslint": "latest",
-    "eslint-plugin-react-hooks": "latest",
-    "eslint-plugin-react-refresh": "latest",
     "typescript": "latest",
     "vite": "catalog:",
     "vite-plus": "catalog:"
