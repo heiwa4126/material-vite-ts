@@ -1,13 +1,14 @@
 {
   "name": "material-vite-ts",
-  "private": true,
   "version": "5.0.0",
+  "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "dev": "vp dev",
+    "build": "tsc && vp build",
     "lint": "eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
+    "preview": "vp preview",
+    "prepare": "vp config"
   },
   "dependencies": {
     "@emotion/react": "latest",
@@ -26,9 +27,10 @@
     "@vitejs/plugin-react": "latest",
     "@vitejs/plugin-react-swc": "latest",
     "eslint": "latest",
-    "eslint-plugin-react-refresh": "latest",
     "eslint-plugin-react-hooks": "latest",
+    "eslint-plugin-react-refresh": "latest",
     "typescript": "latest",
-    "vite": "latest"
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
   }
 }
